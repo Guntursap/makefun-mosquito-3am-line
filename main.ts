@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line: string =
-  "3 a.m. by your pillow: table for one — I'll start with the left ankle you left out as a tip.";
+  "3 a.m. under your blanket: five stars — cozy host, warm left big toe, would bite again.";
 
 if (line.length === 0 || line.length > 100 || /[\r\n]/.test(line)) {
   console.error(

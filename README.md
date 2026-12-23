@@ -4,7 +4,7 @@
 [![make.fun rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/Guntursap/makefun-mosquito-3am-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
 [![make.fun reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/Guntursap/makefun-mosquito-3am-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
 
-One funny line, at most 100 characters, spoken by a mosquito at 3 a.m. — naming the time, a place in the room, and the exact bite spot. A tiny waiter, a table for one, and a left ankle left out as a tip.
+One funny line, at most 100 characters, spoken by a mosquito at 3 a.m. — naming the time, a place in the room, and the exact bite spot. A five-star guest review from under the blanket: cozy host, warm left big toe, would bite again.
 
 ## Run
 
